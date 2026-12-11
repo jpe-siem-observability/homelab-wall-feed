@@ -82,9 +82,9 @@ http {{
   }}
 }}
 """)
-        subprocess.run(["nginx", "-t", "-p", str(cls.tmp), "-c", str(cls.tmp / "nginx.conf")],
+        subprocess.run(["nginx", "-e", "stderr", "-t", "-p", str(cls.tmp), "-c", str(cls.tmp / "nginx.conf")],
                        check=True, capture_output=True)
-        cls.nginx = subprocess.Popen(["nginx", "-p", str(cls.tmp), "-c", str(cls.tmp / "nginx.conf")])
+        cls.nginx = subprocess.Popen(["nginx", "-e", "stderr", "-p", str(cls.tmp), "-c", str(cls.tmp / "nginx.conf")])
         for _ in range(50):
             try:
                 with socket.create_connection(("127.0.0.1", cls.port), timeout=0.1):

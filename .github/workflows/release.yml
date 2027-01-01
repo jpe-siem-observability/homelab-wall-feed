@@ -26,8 +26,6 @@ jobs:
     timeout-minutes: 5
     permissions:
       contents: write
-    outputs:
-      tag: ${{ steps.tag.outputs.tag }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -39,13 +37,6 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ steps.tag.outputs.tag }}
-        run: gh release upload "$TAG" homelab-wall-feed-nginx.tar.gz homelab-wall-feed-nginx.tar.gz.sha256 --clobber
-
-  publish:
-    needs: assets
-    uses: JacobPEvans/.github/.github/workflows/_publish-draft-release.yml@v1
-    with:
-      tag: ${{ needs.assets.outputs.tag }}
-      latest: true
-    secrets:
-      GH_APP_PRIVATE_KEY: ${{ secrets.GH_APP_PRIVATE_KEY }}
+        run: |
+          gh release upload "$TAG" homelab-wall-feed-nginx.tar.gz homelab-wall-feed-nginx.tar.gz.sha256 --clobber
+          gh release edit "$TAG" --draft=false --latest

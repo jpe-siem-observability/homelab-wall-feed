@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.1](https://github.com/jpe-siem-observability/homelab-wall-feed/compare/v0.3.0...v0.3.1) (2027-01-01)
+
+
+### Bug Fixes
+
+* **ci:** run the merge gate on every result ([#28](https://github.com/jpe-siem-observability/homelab-wall-feed/issues/28)) ([645e65d](https://github.com/jpe-siem-observability/homelab-wall-feed/commit/645e65da03093cb07ad8e059795dfedd78636e02))
+* **test:** route nginx startup logs to stderr ([#27](https://github.com/jpe-siem-observability/homelab-wall-feed/issues/27)) ([eb7b65f](https://github.com/jpe-siem-observability/homelab-wall-feed/commit/eb7b65fbe23ec4e92771663ce9d49ebddf7ac7f8))
+
 ## [0.3.0](https://github.com/dryvist/homelab-wall-feed/compare/v0.2.1...v0.3.0) (2026-11-03)
 
 

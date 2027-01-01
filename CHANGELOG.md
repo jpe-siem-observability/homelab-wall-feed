@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.2](https://github.com/jpe-siem-observability/homelab-wall-feed/compare/v0.3.1...v0.3.2) (2027-01-01)
+
+
+### Bug Fixes
+
+* **release:** publish the draft with the job's own token ([#30](https://github.com/jpe-siem-observability/homelab-wall-feed/issues/30)) ([fd1e95f](https://github.com/jpe-siem-observability/homelab-wall-feed/commit/fd1e95f0b5f926bfca7d81966a3fbec8f723e512))
+
 ## [0.3.1](https://github.com/jpe-siem-observability/homelab-wall-feed/compare/v0.3.0...v0.3.1) (2027-01-01)
 
 
